@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+backend/.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Runtime data (never commit user documents or databases)
+data/uploads/
+data/chroma_db/
+data/logs/
+data/*.db
+data/*.db-wal
+data/*.db-shm
+runtime/
+*.log
+
+# Environment and secrets
+.env
+.env.local
+*.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Installer output
+installer/output/
+installer/*.exe
+
+# Evaluation output
+evaluation/results/

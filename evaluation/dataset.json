@@ -1,0 +1,78 @@
+{
+  "name": "Local RAG Document Assistant evaluation set",
+  "description": "Grounded questions over synthetic documents plus one out-of-scope question.",
+  "cases": [
+    {
+      "id": "launch-date",
+      "question": "When is the Harbor project scheduled to launch?",
+      "expect_all": ["march 14"],
+      "expect_any": ["2026"],
+      "expected_sources": ["harbor-project.md"],
+      "expected_page": null,
+      "no_context": false
+    },
+    {
+      "id": "project-lead",
+      "question": "Who is the project lead for Harbor?",
+      "expect_all": ["dana"],
+      "expect_any": ["whitfield"],
+      "expected_sources": ["harbor-project.md"],
+      "expected_page": null,
+      "no_context": false
+    },
+    {
+      "id": "budget",
+      "question": "What is the approved budget for the Harbor pilot?",
+      "expect_all": ["48000"],
+      "expect_any": ["budget", "dollars"],
+      "expected_sources": ["harbor-project.md"],
+      "expected_page": null,
+      "no_context": false
+    },
+    {
+      "id": "solvent-protection",
+      "question": "What protective equipment is required before handling solvent?",
+      "expect_all": [],
+      "expect_any": ["goggles", "gloves", "lab coat"],
+      "expected_sources": ["lab-safety.txt"],
+      "expected_page": null,
+      "no_context": false
+    },
+    {
+      "id": "emergency-extension",
+      "question": "What extension should I call for a large chemical spill?",
+      "expect_all": ["4417"],
+      "expect_any": [],
+      "expected_sources": ["lab-safety.txt"],
+      "expected_page": null,
+      "no_context": false
+    },
+    {
+      "id": "annual-leave",
+      "question": "How many days of paid annual leave do full-time employees receive?",
+      "expect_all": ["24"],
+      "expect_any": ["days"],
+      "expected_sources": ["leave-policy.md"],
+      "expected_page": null,
+      "no_context": false
+    },
+    {
+      "id": "pdf-cold-storage",
+      "question": "At what temperature must samples requiring cold storage be kept?",
+      "expect_all": ["80"],
+      "expect_any": ["-80", "minus 80", "negative 80"],
+      "expected_sources": ["field-guide.pdf"],
+      "expected_page": 2,
+      "no_context": false
+    },
+    {
+      "id": "out-of-scope",
+      "question": "What is the capital city of Australia?",
+      "expect_all": [],
+      "expect_any": [],
+      "expected_sources": [],
+      "expected_page": null,
+      "no_context": true
+    }
+  ]
+}
